@@ -2,8 +2,7 @@
 
 A lightweight, full-stack web application for uploading, filtering, browsing, and managing exam paper PDFs. Built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **Appwrite Cloud** (`TablesDB` + `Storage`).
 
-- **Live Demo:** `[Paste your Vercel URL here]`
-- **Repository:** `[Paste your GitHub URL here]`
+- **Live Demo:** https://examvault-sigma.vercel.app/
 
 ---
 
@@ -28,12 +27,12 @@ A lightweight, full-stack web application for uploading, filtering, browsing, an
 
 ## Appwrite Setup
 
-1. **Create a Project** in [Appwrite Cloud](https://cloud.appwrite.io) and register your **Web Platforms** under *Overview → Platforms*:
+1. **Create a Project** in [Appwrite Cloud](https://cloud.appwrite.io) and register your **Web Platforms** under _Overview → Platforms_:
    - `localhost` (for local development)
    - Your deployed Vercel hostname (e.g., `your-app.vercel.app`)
 2. **Create a Storage Bucket** (e.g., `exam-papers`):
    - **Allowed file extensions:** `pdf`
-   - **Permissions:** `Any` → `Create`, `Read`, `Delete` *(MVP only)*
+   - **Permissions:** `Any` → `Create`, `Read`, `Delete` _(MVP only)_
 3. **Create a Database & Table** (e.g., `papers-db` → `papers`):
    - **Columns** (all required strings):
      - `title` (size `255`)
@@ -41,7 +40,7 @@ A lightweight, full-stack web application for uploading, filtering, browsing, an
      - `semester` (size `20`)
      - `fileId` (size `100`)
    - **Index:** `subject_idx` — Type: `Key`, Column: `subject`, Order: `ASC`
-   - **Permissions:** `Any` → `Create`, `Read`, `Delete` *(MVP only)*
+   - **Permissions:** `Any` → `Create`, `Read`, `Delete` _(MVP only)_
 
 ---
 
@@ -52,3 +51,4 @@ A lightweight, full-stack web application for uploading, filtering, browsing, an
    git clone <your-repo-url>
    cd exam-paper-mvp
    npm install
+   ```
